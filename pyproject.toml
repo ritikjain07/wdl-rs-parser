@@ -1,0 +1,33 @@
+[build-system]
+requires = ["maturin>=0.14,<0.15"]
+build-backend = "maturin"
+
+[project]
+name = "wdl_rs_parser"
+version = "0.1.0"
+description = "Production-quality Rust-Python DSL parser using PyO3"
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [{name = "GSOC 2026"}]
+license = {text = "MIT"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Rust",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries",
+]
+keywords = ["rust", "python", "pyo3", "parser", "wdl"]
+
+[project.urls]
+Homepage = "https://github.com/example/wdl-rs-parser"
+Documentation = "https://github.com/example/wdl-rs-parser#readme"
+Repository = "https://github.com/example/wdl-rs-parser.git"
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
+python-source = "."

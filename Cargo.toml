@@ -1,0 +1,22 @@
+[package]
+name = "wdl_rs_parser"
+version = "0.1.0"
+edition = "2021"
+description = "A production-quality WDL-inspired DSL parser in Rust, exposed to Python via PyO3"
+authors = ["GSOC 2026"]
+
+[lib]
+name = "wdl_rs_parser"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.20", features = ["extension-module"] }
+regex = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+pytest = "0.1"
+
+[package.metadata.maturin]
+name = "wdl_rs_parser"

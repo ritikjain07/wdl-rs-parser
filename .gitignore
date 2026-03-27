@@ -1,0 +1,47 @@
+# Rust and Python build artifacts
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Testing
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Local development
+*.local
+.env
+.env.local
+
+# Maturin
+target_maturin/
+dist/
+*.whl
